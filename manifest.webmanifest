@@ -1,0 +1,11 @@
+{
+  "name": "Run Hub",
+  "short_name": "Run Hub",
+  "description": "Your personal running training hub.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f7f5ee",
+  "theme_color": "#f7f5ee",
+  "icons": [{"src":"icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}]
+}
